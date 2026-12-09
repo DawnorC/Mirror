@@ -1,0 +1,24 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "镜子"
+    },
+    {
+      "name": "camera_permission_reason",
+      "value": "镜子需要使用相机提供前置镜面预览，用于查看皮肤细节"
+    },
+    {
+      "name": "gesture_permission_reason",
+      "value": "镜子需要识别握持手侧，以便将变焦滑条放在便于单手操作的一侧"
+    }
+  ]
+}
